@@ -15,7 +15,7 @@
   --shadow: 0 1px 2px rgba(22, 48, 77, .04), 0 8px 24px rgba(22, 48, 77, .06);
   --serif: 'Playfair Display', Georgia, serif;
   --sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --header-h: 72px;
+  --header-h: 88px;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -68,17 +68,17 @@ p { margin: 0; }
   border-bottom: 1px solid var(--line);
 }
 .nav-wrap { display: flex; align-items: center; justify-content: space-between; height: var(--header-h); }
-.brand { display: flex; align-items: center; gap: 12px; color: var(--ink); }
+.brand { display: flex; align-items: center; gap: 14px; color: var(--ink); }
 .brand:hover { color: var(--ink); }
 .brand-mark {
-  width: 42px; height: 42px; flex: none; border-radius: 10px;
-  border: 1.5px solid var(--brass); background: var(--surface);
+  width: 56px; height: 56px; flex: none; border-radius: 12px;
+  border: 2px solid var(--brass); background: var(--surface);
   display: grid; place-items: center;
-  font: 600 1.3rem var(--serif); color: var(--accent);
+  font: 600 1.8rem var(--serif); color: var(--accent);
 }
-.brand-text { display: flex; flex-direction: column; line-height: 1.15; }
-.brand-name { font: 600 1.15rem var(--serif); }
-.brand-sub { font-size: .66rem; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-2); }
+.brand-text { display: flex; flex-direction: column; line-height: 1.1; gap: 3px; }
+.brand-name { font: 600 1.75rem var(--serif); color: var(--ink); letter-spacing: .01em; }
+.brand-sub { font-size: .8rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
 
 .site-nav { display: flex; align-items: center; gap: 28px; }
 .site-nav a:not(.btn) { color: var(--ink-2); font-size: .95rem; font-weight: 500; position: relative; }
@@ -270,11 +270,12 @@ p { margin: 0; }
 
 /* ---------- Phone ---------- */
 @media (max-width: 560px) {
-  :root { --header-h: 64px; }
+  :root { --header-h: 76px; }
   .container { padding: 0 16px; }
-  .brand-mark { width: 38px; height: 38px; font-size: 1.15rem; }
-  .brand-name { font-size: 1.05rem; }
-  .brand-sub { font-size: .6rem; letter-spacing: .12em; }
+  .brand { gap: 10px; }
+  .brand-mark { width: 46px; height: 46px; font-size: 1.45rem; border-radius: 10px; }
+  .brand-name { font-size: 1.4rem; }
+  .brand-sub { font-size: .66rem; letter-spacing: .1em; }
   .site-nav { padding: 8px 16px 20px; }
 
   .hero { padding: 36px 0 40px; }
